@@ -1,4 +1,4 @@
-# Local Linux Hardware Q&A Assistant (Problem 2)
+# Local Linux Hardware Q&A Assistant
 
 A security-first conversational assistant (CLI + Web UI) that inspects a Linux laptop's hardware via **allow-listed, read-only system tools** (`lscpu`, `lsblk`, `free`, `lspci`, `dmidecode`, `/proc`, `/sys`), normalizes raw output into validated JSON schemas, and answers multi-turn hardware questions without guessing or hallucinating.
 
@@ -70,7 +70,7 @@ linux-hardware-qa/
 ## Quickstart
 
 ```bash
-cd /Users/kashyap_singh/Projects/linux-hardware-qa
+cd /Users/kartik_singh/Projects/linux-hardware-qa
 python3.13 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
