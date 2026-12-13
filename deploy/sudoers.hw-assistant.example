@@ -1,0 +1,8 @@
+# Example least-privilege sudoers drop-in: /etc/sudoers.d/hw-assistant
+# Install with: sudo visudo -f /etc/sudoers.d/hw-assistant
+# Grants a non-root user read-only access ONLY to fixed dmidecode queries.
+
+Cmnd_Alias HW_QA_DMI = /usr/sbin/dmidecode -t memory, /usr/sbin/dmidecode -t system
+
+# Replace <username> with the local Linux account running the assistant:
+<username> ALL=(root) NOPASSWD: HW_QA_DMI
